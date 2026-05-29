@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー — RAMMY AI議事録</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans", "Yu Gothic UI", sans-serif; line-height: 1.7; color: #1a1b1f; max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; background: #faf9fe; }
+  h1 { font-size: 28px; border-bottom: 2px solid #003d9b; padding-bottom: 8px; }
+  h2 { font-size: 20px; margin-top: 32px; color: #003d9b; }
+  h3 { font-size: 16px; margin-top: 20px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid #c3c6d6; padding: 8px 12px; text-align: left; vertical-align: top; }
+  th { background: #eeedf3; }
+  .updated { color: #434654; font-size: 14px; margin-top: -8px; }
+  .contact { background: #f4f3f8; padding: 16px; border-radius: 8px; margin-top: 32px; }
+  a { color: #003d9b; }
+</style>
+</head>
+<body>
+
+<h1>プライバシーポリシー</h1>
+<p class="updated">最終更新日: 2026年5月29日 / 適用対象: RAMMY AI議事録（iOS / Web）</p>
+
+<p>RADIX・CG株式会社（以下「当社」）は、当社が提供するモバイルアプリケーション「RAMMY AI議事録」（以下「本アプリ」）における、利用者の個人情報および利用データの取扱いについて、次のとおりプライバシーポリシー（以下「本ポリシー」）を定めます。</p>
+
+<h2>1. 取得する情報</h2>
+
+<p>本アプリは、以下の情報を取得・処理します。</p>
+
+<table>
+  <thead><tr><th>情報の種類</th><th>取得方法</th><th>利用目的</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>音声データ（録音）</td>
+      <td>本アプリ内のマイク機能</td>
+      <td>議事録の自動生成（音声→文字起こし→要約）</td>
+    </tr>
+    <tr>
+      <td>生成された議事録テキスト</td>
+      <td>AI 処理結果</td>
+      <td>履歴として端末紐付けで保存・再表示</td>
+    </tr>
+    <tr>
+      <td>件名・顧客名・訪問日（任意入力）</td>
+      <td>利用者の手入力</td>
+      <td>履歴の検索・整理</td>
+    </tr>
+    <tr>
+      <td>端末識別子（pseudo-user-id）</td>
+      <td>本アプリ起動時に自動生成</td>
+      <td>履歴を端末ごとに分離するため</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>2. 第三者への提供・委託</h2>
+
+<p>音声データおよび議事録の生成・保管のため、以下の外部サービスを利用します。利用者の同意なく上記以外の第三者に情報を提供することはありません。</p>
+
+<table>
+  <thead><tr><th>サービス</th><th>提供先</th><th>送信される情報</th><th>目的</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>Gemini API</td>
+      <td>Google LLC</td>
+      <td>録音音声データ、テキスト</td>
+      <td>議事録の自動生成</td>
+    </tr>
+    <tr>
+      <td>Firebase Firestore</td>
+      <td>Google LLC</td>
+      <td>議事録テキスト、件名、顧客名、訪問日、端末識別子</td>
+      <td>履歴の永続化</td>
+    </tr>
+    <tr>
+      <td>Google Drive（任意）</td>
+      <td>Google LLC</td>
+      <td>生成された議事録ファイル</td>
+      <td>利用者の指定に基づくバックアップ</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>3. データの保管期間</h2>
+
+<ul>
+  <li>録音音声: AI 処理完了後、当社サーバ・端末から速やかに削除されます。</li>
+  <li>生成された議事録: 利用者が削除操作を行うまで Firestore に保管されます。</li>
+  <li>端末識別子: 本アプリをアンインストールするか、設定画面から「端末 ID を再生成」した時点で旧 ID は無効になります。</li>
+</ul>
+
+<h2>4. 利用者によるデータの削除</h2>
+
+<p>利用者は、本アプリ内の以下の機能により、自身のデータを削除できます。</p>
+
+<ul>
+  <li><strong>個別削除</strong>: 要約結果画面の削除ボタン</li>
+  <li><strong>全件削除</strong>: 「設定」タブの「この端末の履歴を全削除」ボタン</li>
+  <li><strong>端末識別子のリセット</strong>: 「設定」タブの「端末 ID を再生成」ボタン</li>
+</ul>
+
+<h2>5. トラッキング・広告識別子</h2>
+
+<p>本アプリは、利用者の行動を追跡するためのトラッキング技術（IDFA を含む）を利用していません。本アプリ内に第三者広告は表示されません。</p>
+
+<h2>6. 利用者の権利</h2>
+
+<p>利用者は、自身の情報に関し、開示・訂正・利用停止・削除を求める権利を有します。請求は下記連絡先までお願いします。</p>
+
+<h2>7. クッキーおよびローカルストレージ</h2>
+
+<p>Web 版では、利用者の利便性向上のため localStorage を利用して端末識別子を保存します。本利用はトラッキング目的ではありません。</p>
+
+<h2>8. セキュリティ</h2>
+
+<p>本アプリと外部サービス間の通信はすべて HTTPS (TLS) で暗号化されています。本アプリは独自の暗号化アルゴリズムを使用していません（米国輸出規制 5D002 該当外）。</p>
+
+<h2>9. 未成年者の利用</h2>
+
+<p>本アプリは事業者向けに設計されています。13 歳未満の利用は想定していません。</p>
+
+<h2>10. 本ポリシーの変更</h2>
+
+<p>本ポリシーは、法令の改正や本アプリの仕様変更に伴い予告なく更新されることがあります。重要な変更がある場合は、本アプリ内または本ページで告知します。</p>
+
+<div class="contact">
+<h2 style="margin-top:0;">11. お問い合わせ窓口</h2>
+<p>本ポリシーまたは個人情報の取扱いに関するお問い合わせは、下記までお願いします。</p>
+<p>
+  RADIX・CG株式会社<br>
+  個人情報取扱責任者: 宮家好昌<br>
+  メール: <a href="mailto:miyakey01@gmail.com">miyakey01@gmail.com</a>
+</p>
+</div>
+
+</body>
+</html>
