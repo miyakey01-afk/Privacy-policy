@@ -1,6 +1,6 @@
 # Privacy Policy Hosting
 
-RADIX・CG 株式会社が提供する各アプリのプライバシーポリシーを GitHub Pages で公開するためのリポジトリ。
+miyakey01（個人開発者）が提供するアプリのプライバシーポリシーを GitHub Pages で公開するためのリポジトリ。
 
 ## 公開中のアプリ
 
