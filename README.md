@@ -7,6 +7,7 @@ miyakey01（個人開発者）が提供するアプリのプライバシーポ�
 | アプリ | URL |
 |---|---|
 | RAMMY AI議事録（iOS / Web） | https://miyakey01-afk.github.io/Privacy-policy/rammy-ai-gijiroku/ |
+| ラスベガス・ゴルフ・ゲーム（iOS） | https://miyakey01-afk.github.io/Privacy-policy/lasvegasgolf.html |
 
 ## 構成
 
